@@ -228,26 +228,6 @@ export function HomeSections() {
         </div>
       </section>
 
-      <Reveal as="section" className="split-section intro-section" delay={0.04}>
-        <div>
-          <span className="eyebrow">EXPERIÊNCIA</span>
-          <h2>Antes de visitar, o cliente já está formando uma opinião.</h2>
-        </div>
-        <div className="split-copy">
-          <p>
-            Hoje, a primeira experiência com uma empresa muitas vezes acontece pela tela. É no Google, no Maps, no site ou em um link enviado pelo WhatsApp que o cliente começa a conhecer o lugar.
-          </p>
-          <p>
-            E quando a presença digital não consegue transmitir aquilo que o espaço realmente oferece, parte dessa experiência se perde. A Guded existe para mudar isso.
-          </p>
-          <p>
-            Criamos uma apresentação digital que aproxima a experiência online da experiência real — permitindo que o cliente explore, entenda e conheça o seu negócio antes mesmo de chegar.
-          </p>
-          <ButtonLink href="#como-funciona" variant="dark">
-            Ver como funciona
-          </ButtonLink>
-        </div>
-      </Reveal>
 
       <section className="benefits-section">
         <div className="sticky-copy">
