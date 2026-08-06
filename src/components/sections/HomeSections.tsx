@@ -144,7 +144,7 @@ export function HomeSections() {
       <section className="hero" id="inicio" aria-labelledby="hero-title">
         <div className="hero-copy">
           <Reveal>
-            <h1 id="hero-title">SEU NEGÓCIO PODE SER CONHECIDO ANTES MESMO DA PRIMEIRA VISITA.</h1>
+            <h1 id="hero-title">Seu negócio pode ser conhecido antes mesmo da primeira visita.</h1>
           </Reveal>
           <Reveal delay={0.1}>
             <p>
