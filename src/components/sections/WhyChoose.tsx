@@ -6,21 +6,11 @@ export function WhyChoose() {
     <section className="why-choose-section" aria-labelledby="why-title">
       <div className="why-inner">
         <div className="why-copy">
-          <span className="eyebrow">Por que nos escolher</span>
-          <h2 id="why-title">Por Que Empresas Locais Escolhem a Guded</h2>
+          <h2 id="why-title">Por que escolher a Guded?</h2>
           <p className="why-intro">
-            Existe muito gestor de tráfego, social media e freelancer dizendo que faz SEO local. A TNG Digital se diferencia no que mais importa: estrutura, processo e resultado tangível para empresas locais.
+            Criamos experiências digitais que permitem ao cliente conhecer seu espaço antes da visita e te colocam a frente do seu concorrente
           </p>
 
-          <ul className="why-list">
-            <li>
-              <CheckCircle aria-hidden="true" size={18} />
-              <div>
-                <strong>Cliente como parceiro.</strong> Você não é número. É um projeto que acompanhamos mês a mês com
-                ajustes baseados em dados reais.
-              </div>
-            </li>
-          </ul>
         </div>
 
         <aside className="why-stats" aria-hidden>
