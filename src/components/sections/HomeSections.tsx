@@ -148,7 +148,7 @@ export function HomeSections() {
           </Reveal>
           <Reveal delay={0.1}>
             <p>
-              A Guded cria experiências digitais que permitem ao cliente conhecer seu espaço, entender sua estrutura e sentir a proposta do seu negócio antes de chegar até você.
+              A Guded transforma espaços reais em experiências digitais que aproximam o cliente do seu negócio e te colocam acima do seu concorrente.
             </p>
             <p>
               Tours 360°, presença no Google e apresentação digital pensados para tornar a experiência do cliente mais completa e a decisão, mais fácil.
