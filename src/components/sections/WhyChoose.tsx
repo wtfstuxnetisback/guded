@@ -8,7 +8,7 @@ export function WhyChoose() {
         <div className="why-copy">
           <h2 id="why-title">Por que escolher a Guded?</h2>
           <p className="why-intro">
-            Criamos experiências digitais que permitem ao cliente conhecer seu espaço antes da visita e te colocam a frente do seu concorrente
+            Criamos experiências digitais que permitem ao cliente conhecer seu espaço antes da visita e ajudam sua empresa a se destacar da concorrência.
           </p>
 
         </div>
